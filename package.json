@@ -1,0 +1,19 @@
+{
+  "name": "cloud-server-m3",
+  "version": "1.0.0",
+  "description": "Minimal Express server that accepts, validates and stores MP3 uploads",
+  "main": "server.js",
+  "private": true,
+  "license": "MIT",
+  "author": "Luka Tomašević",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.2"
+  }
+}
